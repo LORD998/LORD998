@@ -40,6 +40,17 @@ I am a Portuguese IT and web development professional based in Braunschweig, Ger
 | [Boost AI Server](https://github.com/LORD998/boost-ai-server) | Backend for an AI-powered productivity tool. | TypeScript, Node.js, APIs |
 | [Sites Model](https://github.com/LORD998/Sites-model) | Reusable website templates for freelance projects. | HTML, CSS, web development |
 
+
+## ANF3 Ecosystem — Live Platforms & Free Tools
+
+| Platform | Focus | Website | Free Tools & Feeds |
+| --- | --- | --- | --- |
+| **ANF3** | AI automation, custom software, web & 3D engineering (Braunschweig, Germany) | [afn3.win](https://afn3.win/) | [KI-ROI-Rechner](https://afn3.win/tools/ki-roi-rechner/) · [RSS](https://afn3.win/rss.xml) |
+| **EditMatch+** | Matching creators & companies with vetted video editors | [editmtch.com](https://editmtch.com/) | [Budget Calculator](https://editmtch.com/tools/video-editing-budget-calculator/) · [Brief Generator](https://editmtch.com/tools/video-brief-generator/) · [RSS](https://editmtch.com/rss.xml) |
+| **WAtzao** | Multilingual WhatsApp Business automation & AI support | [watzao.com](https://watzao.com/) | [WhatsApp ROI Calculator](https://watzao.com/tools/whatsapp-roi-calculator/) · [Message Templates](https://watzao.com/tools/whatsapp-message-templates/) · [RSS](https://watzao.com/rss.xml) |
+| **Automatch** | Document OCR, invoice automation & workflow engineering | [automatchcom.com](https://automatchcom.com/) | [Automation ROI Calculator](https://automatchcom.com/tools/automation-roi-calculator/) · [OCR Estimator](https://automatchcom.com/tools/ocr-pipeline-estimator/) · [RSS](https://automatchcom.com/rss.xml) |
+| **AFN3 Books & Courses** | Practical books & courses on AI execution & digital business (DE/EN/ES/PT) | [buch.afn3.win](https://buch.afn3.win/) | [Reading Time & ROI Planner](https://buch.afn3.win/tools/reading-roi-planner/) · [RSS](https://buch.afn3.win/rss.xml) |
+
 ## GitHub activity
 
 <div align="center">
