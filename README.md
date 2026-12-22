@@ -43,13 +43,13 @@ I am a Portuguese IT and web development professional based in Braunschweig, Ger
 
 ## ANF3 Ecosystem — Live Platforms & Free Tools
 
-| Platform | Focus | Website | Free Tools & Feeds |
+| Platform | Focus | Website | Free Tools & Guides |
 | --- | --- | --- | --- |
-| **ANF3** | AI automation, custom software, web & 3D engineering (Braunschweig, Germany) | [afn3.win](https://afn3.win/) | [KI-ROI-Rechner](https://afn3.win/tools/ki-roi-rechner/) · [RSS](https://afn3.win/rss.xml) |
-| **EditMatch+** | Matching creators & companies with vetted video editors | [editmtch.com](https://editmtch.com/) | [Cost Calculator](https://editmtch.com/tools/video-editing-cost-calculator/) · [Brief Generator](https://editmtch.com/tools/video-brief-generator/) · [RSS](https://editmtch.com/rss.xml) |
-| **WAtzao** | Multilingual WhatsApp Business automation & AI support | [watzao.com](https://watzao.com/) | [WhatsApp Link Generator](https://watzao.com/tools/whatsapp-link-generator/) · [Support Calculator](https://watzao.com/tools/whatsapp-support-calculator/) · [RSS](https://watzao.com/rss.xml) |
-| **Automatch** | Document OCR, invoice automation & workflow engineering | [automatchcom.com](https://automatchcom.com/) | [Automation ROI Calculator](https://automatchcom.com/tools/automation-roi-calculator/) · [RSS](https://automatchcom.com/rss.xml) |
-| **AFN3 Books & Courses** | Practical books & courses on AI execution & digital business (DE/EN/ES/PT) | [buch.afn3.win](https://buch.afn3.win/) | [80/20 Verkaufs-Check](https://buch.afn3.win/de/tools/80-20-verkaufs-check/) · [Sales Diagnostic](https://book.afn3.win/en/tools/80-20-sales-diagnostic/) · [RSS](https://buch.afn3.win/rss.xml) |
+| **ANF 3** | AI automation, custom software, web & 3D engineering (Braunschweig, Germany) | [afn3.win](https://afn3.win/) · [EN](https://afn3.win/en/) | [Web Cost Estimator](https://afn3.win/tools/web-software-cost-estimator/) · [Automation Hours Calculator](https://afn3.win/tools/automation-roi-hours-calculator/) · [Software Brief Generator](https://afn3.win/tools/software-brief-generator/) |
+| **EditMatch+** | Matching creators & companies with vetted video editors | [editmtch.com](https://editmtch.com/) | [Cost Calculator](https://editmtch.com/tools/video-editing-cost-calculator/) · [Brief Generator](https://editmtch.com/tools/video-brief-generator/) · [Video Editing Research](https://editmtch.com/research) · [Glossary](https://editmtch.com/glossary/) |
+| **WAtzao** | Multilingual WhatsApp Business automation & AI CRM | [watzao.com](https://watzao.com/) | [WhatsApp Link & QR Generator](https://watzao.com/tools/whatsapp-link-qr-generator/) · [Support ROI Calculator](https://watzao.com/tools/whatsapp-support-roi-calculator/) · [Greeting Flow Builder](https://watzao.com/tools/whatsapp-greeting-flow-builder/) |
+| **Automatch & Cortex** | AI agents, MCP orchestration & business workflow automation | [automatchcom.com](https://automatchcom.com/) | [AI Agent Readiness](https://automatchcom.com/tools/ai-agent-readiness-diagnostic/) · [MCP Integration Architect](https://automatchcom.com/tools/mcp-integration-architect/) · [Automation Time Calculator](https://automatchcom.com/tools/process-automation-time-calculator/) |
+| **AFN3 Books & Courses** | Practical books & courses on AI execution & digital business (DE/EN/PT/ES) | [buch.afn3.win](https://buch.afn3.win/de/) · [book.afn3.win](https://book.afn3.win/en/) · [livro.afn3.win](https://livro.afn3.win/pt/) · [libro.afn3.win](https://libro.afn3.win/es/) | [Business Reading Roadmap (EN)](https://book.afn3.win/en/guides/business-reading-roadmap/) · [Unternehmer-Leseplan (DE)](https://buch.afn3.win/de/ratgeber/unternehmer-leseplan/) |
 
 ## GitHub activity
 
